@@ -1,0 +1,25 @@
+{
+ "tilejson": "3.0.0",
+ "name": "dmas",
+ "tiles": [
+  "https://cdn.jsdelivr.net/gh/shearwater-data/us-zcta-topojson@v1.1.0/tiles/dma/{z}/{x}/{y}.pbf"
+ ],
+ "minzoom": 3,
+ "maxzoom": 8,
+ "bounds": [
+  -170.847,
+  -14.3655,
+  -66.9493,
+  70.511
+ ],
+ "vector_layers": [
+  {
+   "id": "dmas",
+   "fields": {
+    "dma_code": "String"
+   },
+   "minzoom": 3,
+   "maxzoom": 8
+  }
+ ]
+}
