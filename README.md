@@ -21,18 +21,20 @@ Pin a version tag in the URL so the CDN can cache it long term. Decode with `top
 
 These are simplified for display, not for measurement or analysis.
 
-## v1.1.0: GeoJSON and vector tiles for BI tools
+## v1.1.1: GeoJSON and vector tiles for BI tools
+
+Use v1.1.1, not v1.1.0 (v1.1.0 exceeds the jsDelivr 50 MB package limit, so its tiles are not served).
 
 Added for tools that take GeoJSON or TileJSON region sources (not TopoJSON). The `zip/` files above are unchanged.
 
-- `geojson/zip_us_1pct.geojson` (9.0 MB, 2.1 MB gzipped) and `geojson/zip_us_3pct.geojson` (11.2 MB, 2.8 MB gzipped): all ZCTAs nationally, property `zip5` (5-character string), simplified to 1% / 3%, precision 0.0001.
+- `geojson/zip_us_1pct.geojson` (9.0 MB, 2.1 MB gzipped): all ZCTAs nationally, property `zip5` (5-character string), simplified to 1%, precision 0.0001.
 - `geojson/dma.geojson` (278 KB, 84 KB gzipped): Nielsen DMA regions, properties `dma_code` (string, e.g. `"501"`) and `dma_name`. Lower 48 from [simzou/nielsen-dma](https://github.com/simzou/nielsen-dma); Honolulu (744) is all Hawaii ZCTAs dissolved; Anchorage (743) is an approximation from its metro ZCTAs. Fairbanks (745) and Juneau (747) are not included.
 - `tiles/zip/tilejson.json`: static Mapbox vector tiles, zoom 3 to 10, source layer `zips`, property `zip5`, from an 8% simplification. 16,510 tiles, about 22 MB.
 - `tiles/dma/tilejson.json`: static vector tiles, zoom 3 to 8, source layer `dmas`, properties `dma_code`, `dma_name`.
 
 Use:
 
-    https://cdn.jsdelivr.net/gh/shearwater-data/us-zcta-topojson@v1.1.0/geojson/dma.geojson
-    https://cdn.jsdelivr.net/gh/shearwater-data/us-zcta-topojson@v1.1.0/tiles/zip/tilejson.json
+    https://cdn.jsdelivr.net/gh/shearwater-data/us-zcta-topojson@v1.1.1/geojson/dma.geojson
+    https://cdn.jsdelivr.net/gh/shearwater-data/us-zcta-topojson@v1.1.1/tiles/zip/tilejson.json
 
 Tiles were cut with geojson-vt and encoded with vt-pbf (uncompressed .pbf).
