@@ -2,10 +2,10 @@
  "tilejson": "3.0.0",
  "name": "zips",
  "tiles": [
-  "https://cdn.jsdelivr.net/gh/shearwater-data/us-zcta-topojson@v1.1.1/tiles/zip/{z}/{x}/{y}.pbf"
+  "https://cdn.jsdelivr.net/gh/shearwater-data/us-zcta-topojson@v1.1.2/tiles/zip/{z}/{x}/{y}.pbf"
  ],
  "minzoom": 3,
- "maxzoom": 10,
+ "maxzoom": 9,
  "bounds": [
   -176.6967,
   -14.3737,
@@ -19,7 +19,7 @@
     "zip5": "String"
    },
    "minzoom": 3,
-   "maxzoom": 10
+   "maxzoom": 9
   }
  ]
 }

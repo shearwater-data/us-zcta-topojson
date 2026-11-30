@@ -2,7 +2,7 @@
  "tilejson": "3.0.0",
  "name": "dmas",
  "tiles": [
-  "https://cdn.jsdelivr.net/gh/shearwater-data/us-zcta-topojson@v1.1.1/tiles/dma/{z}/{x}/{y}.pbf"
+  "https://cdn.jsdelivr.net/gh/shearwater-data/us-zcta-topojson@v1.1.2/tiles/dma/{z}/{x}/{y}.pbf"
  ],
  "minzoom": 3,
  "maxzoom": 8,
